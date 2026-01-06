@@ -1,0 +1,22 @@
+body {
+  scroll-behavior: smooth;
+}
+
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(to right, #0d6efd, #0a58ca);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+#skills div {
+  font-weight: 600;
+  padding: 10px;
+}
+
+.card {
+  border-radius: 10px;
+}
